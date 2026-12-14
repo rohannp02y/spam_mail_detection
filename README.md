@@ -1,86 +1,65 @@
 # Spam Email Detection
 
-A simple project to detect spam emails using Machine Learning.
+A machine learning project that detects **spam emails** from email text using Python and scikit-learn. `train.py` trains the model on `mail_data.csv`, and `predict.py` uses the trained model to check whether an email is spam or ham.
 
-## How It Works
+Tech stack: Python, scikit-learn, pandas.
 
-1. **train.py** - Trains the model on your data
-2. **predict.py** - Uses the trained model to check if emails are spam
+## How to run
+
+```bash
+git clone https://github.com/rohannp02y/spam_mail_detection.git
+cd spam_mail_detection
+pip install -r requirements.txt
+python train.py
+python predict.py
+```
 
 ## Setup
 
-### Step 1: Install Dependencies
+### Step 1: Install dependencies
+
 ```bash
 pip install -r requirements.txt
 ```
 
-### Step 2: Prepare Data
-Make sure you have `mail_data.csv` in the same folder with:
+### Step 2: Prepare data
+
+Make sure `mail_data.csv` is in the same folder, with:
+
 - `Message` column (email text)
 - `Category` column (spam or ham)
 
-### Step 3: Train the Model
+### Step 3: Train the model
+
 ```bash
 python train.py
 ```
 
-This creates 2 files:
-- `model.pkl` - The trained model
-- `vectorizer.pkl` - The text converter
+This creates two files:
 
-### Step 4: Make Predictions
+- `model.pkl` — the trained model
+- `vectorizer.pkl` — the text vectorizer
+
+### Step 4: Make predictions
+
 ```bash
 python predict.py
 ```
 
-## What Each File Does
+## Project structure
 
-| File | Purpose |
-|------|---------|
-| `train.py` | Trains the model on mail_data.csv |
-| `predict.py` | Tests the model with sample emails |
-| `model.pkl` | Saved trained model |
-| `vectorizer.pkl` | Saved text converter |
-| `mail_data.csv` | Your dataset |
-| `requirements.txt` | Python packages needed |
-
-## To Upload to GitHub
-
-1. Create a GitHub account
-2. Create a new repository
-3. Copy all these files to a folder
-4. Run these commands:
-```bash
-git init
-git add .
-git commit -m "Add spam detection project"
-git branch -M main
-git remote add origin https://rohannp02y.github.io
-git push -u origin main
+```
+spam_mail_detection/
+├── mail_data.csv
+├── predict.py
+├── requirements.txt
+├── train.py
+└── README.md
 ```
 
-Done! Your project is on GitHub! 🎉
+## Author
 
-## Customization
+**Rohan Neupane**
 
-To test your own email, edit `predict.py`:
-```python
-test_emails = [
-    "Your email text here",
-    "Another email to test"
-]
-```
-
-Then run:
-```bash
-python predict.py
-```
-```
-
----
-
-## **QUICK START STEPS** 
-
-1. **Create a folder** on your computer
-```
-   my-spam-project/
+- GitHub: https://github.com/rohannp02y
+- LinkedIn: https://www.linkedin.com/in/rohan-neupane
